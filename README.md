@@ -1,22 +1,25 @@
-\<!-- ===================================================== -->
+<!-- ===================================================== -->
+<!--                    PROFILE BANNER                    -->
+<!-- ===================================================== -->
 
-\<!--                    PROFILE BANNER                    -->
+<div align="center">
 
-\<!-- ===================================================== -->
+  <img src="./assets/profile-banner.png" width="100%" alt="Jay Solanki - Developer Banner" />
 
-\<div align="center">
+  <br />
 
-\<img src="assets/profile-banner.png" width="100%" alt="Jay Solanki - Developer Banner"/>
+  <a href="https://github.com/Jaysolanki07">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;Generative+AI+Enthusiast;Backend+Engineering;C%2B%2B+Problem+Solver"
+      alt="Typing SVG"
+    />
+  </a>
 
-\<br/>
+  <br />
 
-\<a href="[https://github.com/Jaysolanki07](https://github.com/Jaysolanki07)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;Generative+AI+Enthusiast;Backend+Engineering;C%2B%2B+Problem+Solver](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;MERN+Stack+Developer;Generative+AI+Enthusiast;Backend+Engineering;C%2B%2B+Problem+Solver)" alt="Typing SVG"/> \</a>
+  **Building Products | Solving Problems | Learning Every Day**
 
-\<br/>
-
-**Building Products | Solving Problems | Learning Every Day**
-
-\</div>
+</div>
 
 ---
 
@@ -26,12 +29,12 @@ Hey! I'm **Jay Solanki**, a Computer Science and Engineering student specializin
 
 I enjoy building practical applications, designing secure backend systems, and exploring AI-powered solutions.
 
-- 🎓 B.Tech CSE Student (2024–2028)
-- 💻 Full-Stack Developer specializing in MERN.
-- 🤖 Exploring Generative AI, RAG and AI Agent architectures.
-- 🔐 Interested in secure authentication, RBAC and backend architecture.
-- 🧠 Solved 74+ LeetCode problems using C++.
-- 🌟 Contributor at GirlScript Summer of Code.
+- 🎓 B.Tech in Computer Science and Engineering (2024–2028)
+- 💻 Specializing in Full-Stack Development with the MERN stack.
+- 🤖 Exploring Generative AI, RAG, and AI Agent architectures.
+- 🔐 Interested in secure authentication, authorization, and backend architecture.
+- 🧠 Solved **74+ LeetCode problems** using C++.
+- 🌟 Contributor at **GirlScript Summer of Code**.
 - 🎯 Seeking Full-Stack Development / Software Engineering internship opportunities.
 
 ---
@@ -40,32 +43,32 @@ I enjoy building practical applications, designing secure backend systems, and e
 
 ### Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=cpp,js,ts](https://skillicons.dev/icons?i=cpp,js,ts)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts" alt="C++, JavaScript, TypeScript" />
+</p>
 
 ### Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="HTML, CSS, React, Tailwind CSS" />
+</p>
 
-- Redux & Redux-Thunk
+- Redux and Redux-Thunk
 - React Router
 - TanStack Query
 
 ### Backend Development & Architecture
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,redis](https://skillicons.dev/icons?i=nodejs,express,mongodb,redis)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express.js" />
+</p>
 
-- Node.js & Express.js
+- Node.js and Express.js
 - RESTful API Development
 - Socket.IO
 - MVC Architecture
 - Razorpay Webhooks
-- Express Validator & Zod
+- Express Validator and Zod
 
 ### AI & Generative AI
 
@@ -78,7 +81,7 @@ I enjoy building practical applications, designing secure backend systems, and e
 
 ### Security & Authentication
 
-- Authentication & Authorization
+- Authentication and Authorization
 - Role-Based Access Control (RBAC)
 - Rate Limiting
 - XSS Mitigation
@@ -86,29 +89,29 @@ I enjoy building practical applications, designing secure backend systems, and e
 
 ### Databases & Developer Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,redis,git,github,vscode](https://skillicons.dev/icons?i=mongodb,redis,git,github,vscode)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,redis,git,github,vscode" alt="MongoDB, Redis, Git, GitHub, VS Code" />
+</p>
 
 - MongoDB Indexing
 - Aggregation Pipelines
 - Database Schema Design
-- Git & GitHub
+- Git and GitHub
 
 ### Core Computer Science
 
-- Data Structures & Algorithms (C++)
+- Data Structures and Algorithms (C++)
 - Object-Oriented Programming (OOP)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
-### 1. Team Sync
+### Team Sync
 
 **Full-Stack MERN Team Collaboration Platform**
 
-Tech Stack: React.js · Node.js · Express.js · MongoDB · Google OAuth
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · Google OAuth
 
 - Engineered a full-stack team collaboration platform for workspace and task management.
 - Implemented Google OAuth for secure user authentication.
@@ -120,88 +123,107 @@ Tech Stack: React.js · Node.js · Express.js · MongoDB · Google OAuth
 
 ## 🏆 Achievements & Recognition
 
-| Achievement                                | Recognition                |
-| ------------------------------------------ | -------------------------- |
-| GirlScript Summer of Code                  | Contributor                |
-| Smart India Hackathon – Internal Hackathon | Top 4 out of 40 teams      |
-| Microsoft Agentic AI Hackathon             | Top 50 out of 1,200+ teams |
-| LeetCode                                   | 74+ problems solved        |
+| Achievement | Recognition |
+| --- | --- |
+| GirlScript Summer of Code | Contributor |
+| Smart India Hackathon – Internal Hackathon | Top 4 finalist out of 40 teams |
+| Microsoft Agentic AI Hackathon | Top 50 teams out of 1,200+ teams |
+| LeetCode | 74+ problems solved |
 
 ---
 
 ## 📚 Education
 
-**Jawaharlal Institute of Technology**
-RGPV, Bhopal
+**Jawaharlal Institute of Technology**  
+RGPV, Bhopal · Borawan, Khargone, Madhya Pradesh
 
-B.Tech – Computer Science and Engineering
+B.Tech in Computer Science and Engineering  
+**2024 – 2028**
 
-2024 – 2028
-
-**Class XII:** MP Board – 74.4% (2024)
-
-**Class X:** MP Board – 67.8% (2022)
+**Class XII** — MP Board · 74.4% · 2024  
+**Class X** — MP Board · 67.8% · 2022
 
 ---
 
 ## 🎓 Certifications & Training
 
-- **Sheryians Coding School:** Cohort 3.0 – Full-Stack Web Development (Ongoing)
-- **LinkedIn Learning:** C Programming Course Certificate
+- **Sheryians Coding School** — Cohort 3.0, Full-Stack Web Development (Ongoing)
+- **LinkedIn Learning** — C Programming Course Certificate
 
 ---
 
 ## 📈 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Jaysolanki07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Jaysolanki07\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=Jaysolanki07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="Jay Solanki's GitHub statistics"
+  />
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Jaysolanki07&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Jaysolanki07\&theme=tokyonight\&hide_border=true)" />
+  <img
+    height="165"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Jaysolanki07&theme=tokyonight&hide_border=true"
+    alt="Jay Solanki's GitHub streak"
+  />
 
-\<br/>\<br/>
+  <br />
 
-\<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Jaysolanki07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Jaysolanki07\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaysolanki07&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Jay Solanki's most used languages"
+  />
 
-\</div>
+</div>
 
 ---
 
 ## 🏅 GitHub Trophies
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Jaysolanki07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=Jaysolanki07\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8)" width="100%" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=Jaysolanki07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8"
+    width="100%"
+    alt="Jay Solanki's GitHub trophies"
+  />
 
-\</div>
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Jaysolanki07](https://github.com/Jaysolanki07)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/jaysolanki07/](https://www.linkedin.com/in/jaysolanki07/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:jaysolanki9549\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\<a href="[https://jaydev7.ccbp.tech](https://jaydev7.ccbp.tech)">
-\<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
+  <a href="https://github.com/Jaysolanki07">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/jaysolanki07/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jaysolanki9549@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://jaydev7.ccbp.tech">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
 
-\<br/>\<br/>
+  <br />
+  <br />
 
-\<img src="[https://komarev.com/ghpvc/?username=Jaysolanki07&style=for-the-badge&color=0e75b6](https://komarev.com/ghpvc/?username=Jaysolanki07\&style=for-the-badge\&color=0e75b6)" alt="Profile Views"/>
+  <img
+    src="https://komarev.com/ghpvc/?username=Jaysolanki07&style=for-the-badge&color=0e75b6"
+    alt="Profile views"
+  />
 
-\<br/>\<br/>
+  <br />
+  <br />
 
-### 💻 Build. Learn. Contribute. Grow.
+  ### 💻 Build. Learn. Contribute. Grow.
 
-*"Turning ideas into impactful software, one commit at a time."*
+  *"Turning ideas into impactful software, one commit at a time."*
 
-\</div>
+</div>
