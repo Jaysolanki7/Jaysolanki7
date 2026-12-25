@@ -107,50 +107,6 @@ I enjoy building practical applications, designing secure backend systems, and e
 
 ## 🚀 Featured Project
 
-### Team Sync
-
-**Full-Stack MERN Team Collaboration Platform**
-
-**Tech Stack:** React.js · Node.js · Express.js · MongoDB · Google OAuth
-
-- Engineered a full-stack team collaboration platform for workspace and task management.
-- Implemented Google OAuth for secure user authentication.
-- Developed Role-Based Access Control (RBAC).
-- Architected RESTful APIs using Express.js and MongoDB.
-- Implemented structured MVC architecture and database schema design.
-
----
-
-## 🏆 Achievements & Recognition
-
-| Achievement | Recognition |
-| --- | --- |
-| GirlScript Summer of Code | Contributor |
-| Smart India Hackathon – Internal Hackathon | Top 4 finalist out of 40 teams |
-| Microsoft Agentic AI Hackathon | Top 50 teams out of 1,200+ teams |
-| LeetCode | 74+ problems solved |
-
----
-
-## 📚 Education
-
-**Jawaharlal Institute of Technology**  
-RGPV, Bhopal · Borawan, Khargone, Madhya Pradesh
-
-B.Tech in Computer Science and Engineering  
-**2024 – 2028**
-
-**Class XII** — MP Board · 74.4% · 2024  
-**Class X** — MP Board · 67.8% · 2022
-
----
-
-## 🎓 Certifications & Training
-
-- **Sheryians Coding School** — Cohort 3.0, Full-Stack Web Development (Ongoing)
-- **LinkedIn Learning** — C Programming Course Certificate
-
----
 
 ## 📈 GitHub Analytics
 
